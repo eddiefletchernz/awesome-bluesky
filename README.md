@@ -31,6 +31,7 @@ Always use an app password, never your main password!
 
 ## Posts
  - [Profile Cleaner](https://bsky.jazco.dev/cleanup) - A tool to clean up old posts, likes, and reposts
+ - [Set to Send](https://settosend.com) - Schedules Bluesky posts and threads, with a calendar, approvals, an API and an MCP server
  - [skeetgen](https://codeberg.org/mary-ext/skeetgen) - Generate an easily viewable archive of your Bluesky posts
  - [SkyBridge](https://skybridge.fly.dev/) - Proxy between Bluesky and Mastodon
  - [SkySweeper](https://skysweeper.p8.lu/) - Automatically delete old posts
